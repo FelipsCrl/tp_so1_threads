@@ -15,7 +15,7 @@ Pequenos produtores rurais podem enfrentar dificuldades para organizar e acompan
 
 # TECNOLOGIAS UTLIZADAS
 
-## LARAVEL
+### LARAVEL
 O Laravel será utilizado como framework principal para o desenvolvimento da aplicação. A escolha se deve à sua estrutura organizada, que facilita a implementação das funcionalidades, gerenciamento de rotas, regras de negócio e comunicação com o banco de dados.
 
 ## HTML
