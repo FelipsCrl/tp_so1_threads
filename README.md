@@ -10,7 +10,7 @@ uma plataforma web intuitiva e de fácil acesso para gestão agropecuária, dese
 ### OBJETIVO
 Desenvolver um sistema de gestão agropecuária voltado para pequenos produtores rurais, com foco no controle de entradas e saídas financeiras, no acompanhamento das safras e da produtividade e na organização das informações da fazenda por meio de gráficos e indicadores intuitivos.
 
-##3 JUSTIFICATIVA
+### JUSTIFICATIVA
 Pequenos produtores rurais podem enfrentar dificuldades para organizar e acompanhar informações relacionadas às suas despesas, vendas, safras e produtividade, especialmente quando dependem de anotações manuais ou informações descentralizadas. Nesse contexto, o AgroDev busca centralizar essas informações em uma única plataforma, transformando os dados do dia a dia em informações claras que auxiliem o produtor no acompanhamento de seus resultados e na tomada de decisões durante cada safra.
 
 # TECNOLOGIAS UTLIZADAS
