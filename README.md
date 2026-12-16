@@ -52,9 +52,9 @@ php artisan test (executa os testes)
 php artisan test --coverage (executa os testes e calcula a cobertura do código)
 
 # RESULTADOS FINAIS
-#### Branch: master
-#### Status: VERDE
-#### Testes: 37 passed (63 assertions) — após a refatoração continuou 37 passed (63 assertions), incluindo o caso de exceção quando o cliente não pertence à fazenda.
-#### OBS: A cobertura caiu de 29,2% para 25,9% sem perda de qualidade: todos os 37 testes (63 asserções)passaram, mas eliminar código duplicado reduziu linhas repetidas que antes inflavam o total coberto.
+ **Branch:** master
+**Status:** VERDE
+**Testes:** 37 passed (63 assertions) — após a refatoração continuou 37 passed (63 assertions), incluindo o caso de exceção quando o cliente não pertence à fazenda.
+ ***OBS:*** A cobertura caiu de 29,2% para 25,9% sem perda de qualidade: todos os 37 testes (63 asserções)passaram, mas eliminar código duplicado reduziu linhas repetidas que antes inflavam o total coberto.
 
 
